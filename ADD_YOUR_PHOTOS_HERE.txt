@@ -1,0 +1,1 @@
+Add cover.jpg, memory1.jpg, memory2.jpg, and memory3.jpg to this folder.

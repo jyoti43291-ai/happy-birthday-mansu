@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff0f6" />
+  <title>A Little World for My Bestie 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+  <nav class="nav">
+    <a class="brand" href="#home">♡ bestie forever</a>
+    <div class="nav-links">
+      <a href="#memories">Memories</a><a href="#letter">A Letter</a><a href="#wish">Make a Wish</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">A little surprise made just for you ✨</span>
+        <h1>Happy Birthday,<br><span class="script" id="bestieName">My Bestie</span> 💗</h1>
+        <p class="intro">To my favourite human, my partner in every silly moment, and one of the best parts of my life.</p>
+        <a class="button" href="#memories">Open your surprise <span>♡</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="photo-frame hero-photo">
+          <img src="photos/cover.jpg" alt="A favourite photo of us" onerror="this.src='https://placehold.co/600x720/ffe0ec/9b6680?text=Add+your+cover+photo';" />
+          <span class="tape"></span>
+          <p>my forever favourite memory</p>
+        </div>
+        <span class="sparkle s1">✦</span><span class="sparkle s2">♡</span><span class="sparkle s3">✧</span>
+      </div>
+      <div class="scroll-note">scroll for a little love ↓</div>
+    </section>
+
+    <section class="section memories" id="memories">
+      <div class="section-heading">
+        <span class="eyebrow">little moments, big memories</span>
+        <h2>Our memory lane 📸</h2>
+        <p>Some moments are ordinary until they become memories with you.</p>
+      </div>
+      <div class="gallery">
+        <figure class="memory-card rotate-left"><img src="photos/memory1.jpg" alt="Memory one" onerror="this.src='https://placehold.co/600x700/ffe8ef/b06e8b?text=Memory+1';"><figcaption>One of my favourite days ♡</figcaption></figure>
+        <figure class="memory-card rotate-right"><img src="photos/memory2.jpg" alt="Memory two" onerror="this.src='https://placehold.co/600x700/f0e8ff/8c72a8?text=Memory+2';"><figcaption>Too many laughs 😂</figcaption></figure>
+        <figure class="memory-card rotate-left"><img src="photos/memory3.jpg" alt="Memory three" onerror="this.src='https://placehold.co/600x700/fff0d9/a77e52?text=Memory+3';"><figcaption>Us being us ✨</figcaption></figure>
+      </div>
+      <p class="tiny-note">Tip: Replace the sample pictures with your own photos in the <b>photos</b> folder.</p>
+    </section>
+
+    <section class="section reasons">
+      <div class="section-heading">
+        <span class="eyebrow">just a few reasons</span>
+        <h2>Why you're so special 🦋</h2>
+      </div>
+      <div class="reason-grid">
+        <article><span>01</span><h3>Your heart</h3><p>You make people feel seen, heard, and cared for.</p></article>
+        <article><span>02</span><h3>Your craziness</h3><p>Even the most normal day becomes a story with you.</p></article>
+        <article><span>03</span><h3>Your support</h3><p>Thank you for being there in the little and big moments.</p></article>
+        <article><span>04</span><h3>Simply you</h3><p>There is no replacement for the person you are. Never change.</p></article>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="letter">
+        <span class="eyebrow">a note from my heart</span>
+        <h2>A little letter for you 💌</h2>
+        <p>Dear <span id="letterName">Bestie</span>,</p>
+        <p>Happyyyyy Happyyyy Birthdayyyy! 🎀💗 First of all, I hope your day is as beautiful as your heart. Hamesha khush rahooo beteeee! May every day, every hour, and every minute of your life be filled with endless happiness, love, smiles, and beautiful moments. You deserve all the happiness in this world. Keep smiling and shining always! 🥹💕🫶🏻.</p>
+        <p>Bas meri yahi wish hai ki tumhari life mein kabhi khushiyon ki kami na ho. Jo bhi sapne dekho, woh sab poore ho, aur tumhe life ki har beautiful cheez mile. Hamesha yaad rakhna ki tum bahut special ho aur tumhari smile bahut precious hai. No matter what happens, I'll always wish the best for you. Here's to our endless craziness, unforgettable memories, silly talks and a friendship that keeps getting stronger.
+And meri taraf se bahut saaraaaaa pyaar aur dher saara aashirwaad tumheeeee! ❤️🥹 Satyam ki taraf se bhi lots of love and best wishes! Happyyyyy Birthdayyyyy Betuuuuuu! 🎂🎀💗🫂</p>
+        <p class="signature">With lots of love,<br><span id="senderName">Your bestie</span> ♡</p>
+      </div>
+    </section>
+
+    <section class="section wish-section" id="wish">
+      <div class="section-heading">
+        <span class="eyebrow">the birthday moment</span>
+        <h2>Make a wish! 🎂</h2>
+        <p>Tap the cake and let your birthday wish fly into the universe.</p>
+      </div>
+      <button class="cake-button" id="cakeButton" aria-label="Make a birthday wish">
+        <div class="flame" id="flame">♥</div>
+        <div class="candle"></div>
+        <div class="cake-top"></div><div class="cake-body"><span>♡</span><span>♡</span><span>♡</span></div>
+        <div class="cake-plate"></div>
+      </button>
+      <p class="wish-message" id="wishMessage">Make a wish, birthday girl! ✨</p>
+      <button class="button secondary" id="surpriseButton">Open one last surprise 🎁</button>
+      <div class="surprise-message" id="surpriseMessage" hidden>
+        <div class="gift-icon">🎀</div>
+        <h3>You are a once-in-a-lifetime kind of friend.</h3>
+        <p>Thank you for being part of my story. Happy Birthday, my favourite human! 💗</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with endless love, just for you ♡ <span>✨</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
